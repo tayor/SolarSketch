@@ -1,0 +1,15 @@
+SolarSketch is an offline-first off-grid solar system planner and electrical sizing calculator using transparent, glass-box engineering formulas for cabins, vans, boats, and backup power systems.
+
+Key features:
+- Load profiling for AC and DC appliances with daily Wh and peak surge watt calculations
+- Side-by-side 12V, 24V, and 48V system architecture comparison
+- Transparent glass-box calculations for battery bank Ah, solar array wattage, MPPT controller sizing, wire gauge, and fuse ratings
+- Importable and customizable equipment specifications library
+- Vector PDF engineering report export for system documentation and installation reference
+
+Privacy and permissions:
+- Requires zero Android runtime permissions
+- Zero network access: INTERNET and ACCESS_NETWORK_STATE permissions are explicitly removed at build time
+- Pure Kotlin deterministic math with no ads, accounts, or tracking
+
+Licensed under the Apache License 2.0.

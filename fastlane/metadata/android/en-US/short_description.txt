@@ -1,0 +1,1 @@
+Offline off-grid solar system planner with 12V/24V/48V sizing and PDF reports.

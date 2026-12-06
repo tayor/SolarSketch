@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SolarSketch</string>
+    <string name="offline_badge">OFFLINE</string>
+    <string name="preliminary_disclaimer_short">Preliminary Estimate — Verify per Local Code</string>
+    <string name="preliminary_disclaimer_full">PRELIMINARY PLANNING ESTIMATE ONLY — NOT CERTIFIED ELECTRICAL ENGINEERING ADVICE. Calculations are based solely on user-provided assumptions and simplified off-grid models. Final system design, conductor sizing, overcurrent protection (fuses/breakers), disconnects, grounding, and installation must be verified against applicable electrical standards (e.g., NEC, IEC, ABYC, and local regulations) by a qualified professional.</string>
+</resources>
